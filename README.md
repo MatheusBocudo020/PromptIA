@@ -16,7 +16,7 @@ Cadastre os três preços no seu provedor e vincule a oferta especial à mesma e
 
 ## Oferta apresentada
 
-O Básico entrega o banco de mais de 100 comandos com exemplos. O Premium acrescenta o Assistente de Ensaio, o Guia Anti-Cara-de-IA, o roteiro Comece em 5 Minutos e o Checklist das 12 Fotos Essenciais. A página anuncia 12 meses de acesso e 7 dias de garantia. Confira se a entrega no checkout corresponde a essa divisão.
+O Básico entrega apenas o pack reduzido de comandos. O Premium inclui o banco completo com mais de 100 comandos e exemplos, além dos quatro bônus — o Assistente de Ensaio, o Guia Anti-Cara-de-IA, o roteiro Comece em 5 Minutos e o Checklist das 12 Fotos Essenciais. A página anuncia 12 meses de acesso e 7 dias de garantia. Confira se a entrega no checkout corresponde a essa divisão.
 
 ## Publicar no GitHub e na Vercel
 
