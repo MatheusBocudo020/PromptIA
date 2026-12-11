@@ -1,0 +1,23 @@
+POSICIONAI · BIBLIOTECA PREMIUM
+ROTEIRO COMECE EM 5 MINUTOS
+
+Os 5 minutos organizam seu primeiro pedido de imagem. O tempo de geração varia.
+
+0:00–1:00 · ESCOLHA A REFERÊNCIA
+Separe uma foto recente, sem filtro pesado, com boa luz e o rosto nítido. Escolha uma imagem sua em que você se reconhece.
+
+1:00–2:00 · DEFINA UM DESTINO
+Perfil pede rosto legível em tamanho pequeno. Feed aceita vertical 4:5. Para stories, procure 9:16. Para banner, procure 16:9.
+
+2:00–3:00 · COPIE O COMANDO
+Para a primeira tentativa, experimente Luz de assinatura (01) ou Linho na poltrona (11). Abra a cena na biblioteca e copie o prompt completo. Se quiser, informe seu ramo para ajustar a ambientação.
+
+3:00–4:00 · ENVIE A FOTO E O PROMPT
+Abra uma conversa no ChatGPT, anexe sua foto e cole o comando na mesma mensagem. Envie e aguarde o resultado.
+
+4:00–5:00 · FAÇA A PRIMEIRA REVISÃO
+Assim que tiver uma imagem, compare rosto, cabelo, tom de pele e mãos com a referência. Peça uma alteração por vez. Exemplo para copiar:
+
+“Preserve esta pose, o cenário e o figurino. Ajuste somente o rosto para recuperar o formato dos meus olhos, nariz e mandíbula da foto de referência. Mantenha a textura natural da pele.”
+
+Quando aprovar, baixe a imagem e teste o recorte no canal onde ela vai aparecer.

@@ -1,0 +1,35 @@
+POSICIONAI · BIBLIOTECA PREMIUM
+CHECKLIST DAS 12 FOTOS ESSENCIAIS
+
+Comece pelos destinos que você já usa. Para cada foto, marque o que falta e registre o nome da versão aprovada. Os números correspondem aos prompts da biblioteca.
+
+[ ] 1. Foto de perfil — Prompt 01, Luz de assinatura.
+    Prioridade: rosto reconhecível num círculo pequeno. Use no perfil e na bio.
+[ ] 2. Foto “Sobre mim” — Prompt 02, À porta do ateliê.
+    Mostre você e um elemento que explique sua profissão. Use na página Sobre e em apresentações.
+[ ] 3. Assinatura da proposta — Prompt 04, Perfil para assinatura.
+    Olhar nítido e fundo neutro. Teste em tamanho pequeno dentro do documento.
+[ ] 4. Banner do site — Prompt 05, O lado esquerdo da capa.
+    Reserve a metade esquerda para o título. Confira também o recorte no celular.
+[ ] 5. Bastidor de processo — Prompt 22, Esboço antes da entrega.
+    Registre uma etapa que a cliente raramente vê. Use em carrossel ou newsletter.
+[ ] 6. Capa de um vídeo — Prompt 20, Retrato com cortina em movimento.
+    Enquadre na vertical e deixe uma área livre no topo para o título.
+[ ] 7. Retrato de estratégia — Prompt 42, Decisão à mesa.
+    Inclua um gesto de trabalho. Use em proposta comercial ou post sobre como você decide.
+[ ] 8. Experiência de atendimento — Prompt 72, Escuta na poltrona.
+    Mostre acolhimento com um gesto natural. Use na página do seu serviço.
+[ ] 9. Entrega ou produto — Prompt 78, Entrega com cuidado.
+    Mostre escala, acabamento e um gesto de entrega. Use na página da oferta.
+[ ] 10. Foto de rotina — Prompt 81, Café entre tarefas.
+    Mostre uma pausa realista e fácil de identificar. Use em stories.
+[ ] 11. Capa de lançamento — Prompt 91, A caminhada da estreia.
+    Garanta espaço para incluir nome e data fora da imagem gerada.
+[ ] 12. Foto de convite — Prompt 93, Convite para a turma.
+    Reserve área para a chamada. Teste se a foto funciona sem o texto.
+
+PASSADA FINAL
+[ ] Rosto, tom de pele e cabelo me representam.
+[ ] Mãos, acessórios e sombras estão coerentes.
+[ ] O recorte funciona no canal e o título fica legível.
+[ ] Salvei a melhor versão em uma pasta de fotos aprovadas.
