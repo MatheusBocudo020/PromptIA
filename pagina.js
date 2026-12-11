@@ -27,21 +27,6 @@ document.querySelectorAll("dialog").forEach((dialog) => {
   });
 });
 
-const covers = [
-  ["dark-1.webp", "Retrato editorial", "Retrato editorial com blazer e óculos escuros"],
-  ["dark-2.webp", "Marca pessoal", "Retrato em terno bordô com luz de janela"],
-  ["hero-1.webp", "Ao ar livre", "Retrato de Lalá Santos ao lado de um cavalo"]
-];
-let coverIndex = 0;
-$("#cover-next").addEventListener("click", () => {
-  coverIndex = (coverIndex + 1) % covers.length;
-  const [file, name, description] = covers[coverIndex];
-  $("#cover-photo").src = "assets/" + file;
-  $("#cover-photo").alt = description;
-  $("#cover-name").textContent = name;
-  $("#cover-count").textContent = "0" + (coverIndex + 1) + " / 03";
-});
-
 document.querySelectorAll(".compare input").forEach((slider) => {
   slider.addEventListener("input", () => {
     slider.parentElement.style.setProperty("--split", slider.value + "%");
@@ -53,7 +38,7 @@ $("#gallery-more").addEventListener("click", (event) => {
   const expand = button.getAttribute("aria-expanded") === "false";
   gallery.querySelectorAll(".photo:nth-child(n+7)").forEach((photo) => { photo.hidden = !expand; });
   button.setAttribute("aria-expanded", String(expand));
-  button.textContent = expand ? "Mostrar menos fotos" : "Ver as 30 fotos do acervo";
+  button.textContent = expand ? "Mostrar menos fotos" : "Ver as 10 fotos do acervo";
   if (!expand) $("#acervo").scrollIntoView({behavior:"instant"});
 });
 document.querySelectorAll("[data-image]").forEach((button) => {
